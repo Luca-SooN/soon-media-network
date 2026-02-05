@@ -1,0 +1,8 @@
+.center {
+  display: flex;           /* Folosim Flexbox */
+  flex-direction: column;  /* Elemente unul sub altul */
+  align-items: center;     /* Centrează pe orizontală */
+  justify-content: center; /* Centrează pe verticală */
+  height: 100vh;           /* Înălțimea paginii */
+  text-align: center;      /* Texte centrate */
+}
